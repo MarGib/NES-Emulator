@@ -1,20 +1,16 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# RetroWeb NES
 
-# Run and deploy your AI Studio app
+Emulator konsoli NES w przeglądarce, oparty na [JSNES](https://github.com/bfirsh/jsnes). Wczytuje plik ROM z dysku; gier w repozytorium nie ma.
 
-This contains everything you need to run your app locally.
+A NES emulator in the browser, built on [JSNES](https://github.com/bfirsh/jsnes). It loads a ROM file from your disk; no games are included.
 
-View your app in AI Studio: https://ai.studio/apps/drive/14-F3HNdvMcZS1zbSf785mo5QVN1Ff2tv
+## Run locally
 
-## Run Locally
+Requires Node.js.
 
-**Prerequisites:**  Node.js
+```bash
+npm install
+npm run dev
+```
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Built with React, TypeScript and Vite. Optional game tips use the Gemini API: set `GEMINI_API_KEY` in `.env.local`.
